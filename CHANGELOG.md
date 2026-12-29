@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.6.3
+- **Maintenance**: Allowed `pinenacl` 0.7 (`>=0.6.0 <0.8.0`). No API changes.
+
 ## v0.6.2
 - **New Feature**: Introduced a neutered KeyTree constructor: CardanoIcarusKey.neuteredFromSeed.
 - **Enhancement**: Replaced the `BlockFrost` implementation with `KoiosScanner` for improved scanning functionality.
